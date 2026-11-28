@@ -2,7 +2,7 @@ package to;
 
 public class Especial extends Movimento{
 	static int dano = 40;
-	static int custoEnergia = 100;
+	static int custoEnergia = 50;
 	
 	public Especial(){
 		super("Especial");
