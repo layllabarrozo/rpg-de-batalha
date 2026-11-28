@@ -1,7 +1,7 @@
 package to;
 
 public class Defesa extends Movimento{
-	static int energiaGanha = 15;
+	static int energiaGanha = 30;
 	
 	public Defesa(){
 		super("Defesa");
