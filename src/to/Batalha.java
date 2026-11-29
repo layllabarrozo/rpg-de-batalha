@@ -62,4 +62,8 @@ public class Batalha {
     public ArrayList<String> getHistorico() {
         return historico;
     } 
+
+	public void registrarVitoria(Player vencedor) {
+        placar.registrarVitoria(vencedor);
+    }
 }
