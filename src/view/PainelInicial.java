@@ -15,6 +15,7 @@ public class PainelInicial extends JPanel {
 	private JButton botaoSair;
 	private JButton botaoComoJogar;
 	private Font fonteMinecraft;
+	private JButton botaoPlacar;
 	
 	public PainelInicial() {
 		//permite posicionar os botões manualmente
@@ -23,22 +24,29 @@ public class PainelInicial extends JPanel {
 		
 		botaoJogar = new JButton("JOGAR");
 		botaoComoJogar = new JButton("COMO JOGAR");
+		botaoPlacar = new JButton("PLACAR");
 		botaoSair = new JButton("SAIR");
 		
 		
 		// Posição e tamanho dos botões
-		botaoJogar.setBounds(380, 320, 200, 50);
-		botaoComoJogar.setBounds(380, 390, 200, 50);
-		botaoSair.setBounds(380, 460, 200, 50);
+		botaoJogar.setBounds(380, 290, 200, 50);
+		botaoComoJogar.setBounds(380, 360, 200, 50);
+		botaoPlacar.setBounds(380, 430, 200, 50);
+		botaoSair.setBounds(380, 500, 200, 50);
 
 	    // Aparência
 	    configurarBotao(botaoJogar);
 	    configurarBotao(botaoComoJogar);
 	    configurarBotao(botaoSair);
+	    configurarBotao(botaoPlacar);
 
 	    // Ação do botão SAIR
 	    botaoSair.addActionListener(e -> System.exit(0));
 	    botaoComoJogar.addActionListener(e -> mostrarInstrucoes());
+	    botaoPlacar.addActionListener(e -> {
+	        TelaPlacar tela = new TelaPlacar();
+	        tela.setVisible(true);
+	    });
 	    botaoJogar.addActionListener(e -> {
 	        TelaSelecao selecao = new TelaSelecao();
 	        selecao.setVisible(true);
@@ -51,6 +59,7 @@ public class PainelInicial extends JPanel {
 	    add(botaoJogar);
 	    add(botaoSair);
 	    add(botaoComoJogar);
+	    add(botaoPlacar);
 	}
     @Override
     protected void paintComponent(Graphics g) {
