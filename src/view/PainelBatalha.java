@@ -13,6 +13,7 @@ import to.Ataque;
 import to.Defesa;
 import to.Especial;
 import to.Movimento;
+import dao.Placar;
 
 import java.awt.Graphics2D;
 import java.awt.image.BufferedImage;
@@ -593,10 +594,8 @@ public class PainelBatalha extends JPanel {
 	        areaHistorico.setBackground(new Color(15, 15, 15));
 	        scrollHistorico.getViewport().setBackground(new Color(15, 15, 15));
 	        
-	        batalha.registrar(
-	            vencedor.getNome() + " venceu a batalha!"
-	        );
-
+	        batalha.registrar(vencedor.getNome() + " venceu a batalha!");
+	        batalha.registrarVitoria(vencedor);
 	        atualizarHistorico();
 
 	        botaoAtacar.setEnabled(false);
